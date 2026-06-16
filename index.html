@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prashant College | Learn. Lead. Succeed.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span>PC</span>
+        Prashant College
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#campus">Campus</a></li>
+        <li><a href="#admission">Admission</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="tagline">Admissions Open 2026</p>
+      <h1>Shape Your Future at <span>Prashant College</span></h1>
+      <p class="hero-desc">
+        A modern college focused on quality education, practical skills,
+        leadership, and career success.
+      </p>
+      <div class="hero-buttons">
+        <a href="#admission" class="btn primary">Apply Now</a>
+        <a href="#programs" class="btn secondary">Explore Programs</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Why Students Choose Us</h3>
+      <p>Experienced teachers, modern labs, career guidance, and a friendly learning environment.</p>
+      <div class="mini-stats">
+        <div><strong>20+</strong><span>Teachers</span></div>
+        <div><strong>900+</strong><span>Students</span></div>
+        <div><strong>12+</strong><span>Programs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div>
+      <h2>15+</h2>
+      <p>Years of Excellence</p>
+    </div>
+    <div>
+      <h2>95%</h2>
+      <p>Student Satisfaction</p>
+    </div>
+    <div>
+      <h2>30+</h2>
+      <p>Activities Every Year</p>
+    </div>
+    <div>
+      <h2>100%</h2>
+      <p>Career Support</p>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div>
+      <p class="section-label">About Us</p>
+      <h2>Education That Builds Confidence</h2>
+      <p>
+        Prashant College provides a creative and supportive academic environment
+        where students develop knowledge, discipline, leadership, and real-world skills.
+        Our goal is to help every student become confident and successful.
+      </p>
+    </div>
+    <div class="about-box">
+      <h3>Our Mission</h3>
+      <p>To provide quality education with practical learning and strong values.</p>
+      <h3>Our Vision</h3>
+      <p>To become a leading college known for innovation, excellence, and student success.</p>
+    </div>
+  </section>
+
+  <section id="programs" class="section programs">
+    <p class="section-label">Academic Programs</p>
+    <h2>Choose Your Path</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🔬</div>
+        <h3>Science</h3>
+        <p>Physics, Chemistry, Biology, Mathematics, and practical laboratory learning.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">💼</div>
+        <h3>Management</h3>
+        <p>Business, accounting, economics, marketing, and entrepreneurship skills.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">💻</div>
+        <h3>Computer Science</h3>
+        <p>Programming, web development, database, networking, and digital technology.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="campus" class="section campus">
+    <p class="section-label">Campus Life</p>
+    <h2>Learn Beyond the Classroom</h2>
+
+    <div class="gallery">
+      <div class="gallery-card big">
+        <h3>Modern Classrooms</h3>
+      </div>
+      <div class="gallery-card">
+        <h3>Library</h3>
+      </div>
+      <div class="gallery-card">
+        <h3>Science Lab</h3>
+      </div>
+      <div class="gallery-card">
+        <h3>Sports & Events</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="section notices">
+    <p class="section-label">Latest Updates</p>
+    <h2>Notice Board</h2>
+
+    <div class="notice-grid">
+      <div class="notice">
+        <span>June 20, 2026</span>
+        <h3>Admission Form Available</h3>
+        <p>Students can collect admission forms from the college office.</p>
+      </div>
+
+      <div class="notice">
+        <span>June 25, 2026</span>
+        <h3>Orientation Program</h3>
+        <p>New students are invited to attend the orientation program.</p>
+      </div>
+
+      <div class="notice">
+        <span>July 01, 2026</span>
+        <h3>Scholarship Application</h3>
+        <p>Eligible students can apply for merit-based scholarships.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="admission" class="admission">
+    <div>
+      <p class="section-label white">Admissions Open</p>
+      <h2>Start Your Journey With Prashant College</h2>
+      <p>Fill out the admission inquiry form and our team will contact you soon.</p>
+    </div>
+
+    <form class="form" onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <select required>
+        <option value="">Select Program</option>
+        <option>Science</option>
+        <option>Management</option>
+        <option>Computer Science</option>
+      </select>
+      <button type="submit">Submit Inquiry</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <section id="contact" class="section contact">
+    <p class="section-label">Contact</p>
+    <h2>Get In Touch</h2>
+
+    <div class="contact-boxes">
+      <div>
+        <h3>📍 Address</h3>
+        <p>Kathmandu, Nepal</p>
+      </div>
+      <div>
+        <h3>📧 Email</h3>
+        <p>info@prashantcollege.edu.np</p>
+      </div>
+      <div>
+        <h3>📞 Phone</h3>
+        <p>+977-9800000000</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Prashant College</h3>
+    <p>Learn. Lead. Succeed.</p>
+    <p>&copy; 2026 Prashant College. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
